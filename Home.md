@@ -1,4 +1,4 @@
-Borrowino is a platform for borrowing items for free. Any regular user worldwide can offer an item for borrowing and any regular user can make a request for it.
+Borrowino is a platform for borrowing items.
 
 The Borrowino platform consists of 3 main services:
 1. A **REST API** (Laravel)
